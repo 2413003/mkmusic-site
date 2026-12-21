@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MK Music: lessons, jam nights and live music in Milton Keynes</title>
+<meta name="description" content="Find a music teacher near you, join a jam and see what’s on in Milton Keynes.">
+<meta name="theme-color" content="#FFBF23">
+<meta property="og:title" content="MK Music: lessons, jam nights and live music in Milton Keynes">
+<meta property="og:description" content="Find a music teacher near you, join a jam and see what’s on in Milton Keynes.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://2413003.github.io/mkmusic-site/assets/img/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="assets/fonts/sora.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="modulepreload" href="assets/js/home.js">
+<link rel="modulepreload" href="assets/js/city.js">
+<link rel="modulepreload" href="assets/js/pads.js">
+<link rel="modulepreload" href="assets/js/sound.js">
+<link rel="modulepreload" href="assets/js/mk.js">
+<link rel="modulepreload" href="assets/js/gigs.js">
+<link rel="modulepreload" href="assets/js/rows.js">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<header class="top"><a class="logo" href="./"><svg viewBox="0 0 64 64" aria-hidden="true"><clipPath id="c"><path d="M32 60.5C27.6 60.5 24.6 57.2 21.4 52.2C15.2 42.6 8.6 30.6 5.9 20.4C3.6 11.6 7.6 6.6 15.4 4.9C20.4 3.8 26.2 3.3 32 3.3C37.8 3.3 43.6 3.8 48.6 4.9C56.4 6.6 60.4 11.6 58.1 20.4C55.4 30.6 48.8 42.6 42.6 52.2C39.4 57.2 36.4 60.5 32 60.5Z"/></clipPath><path d="M32 60.5C27.6 60.5 24.6 57.2 21.4 52.2C15.2 42.6 8.6 30.6 5.9 20.4C3.6 11.6 7.6 6.6 15.4 4.9C20.4 3.8 26.2 3.3 32 3.3C37.8 3.3 43.6 3.8 48.6 4.9C56.4 6.6 60.4 11.6 58.1 20.4C55.4 30.6 48.8 42.6 42.6 52.2C39.4 57.2 36.4 60.5 32 60.5Z" fill="#fff"/><g clip-path="url(#c)"><path d="M0 0H31C35 7 31 12 33 18C35 25 28 30 21 28C15 26 12 31 5 30L0 28ZM64 20C55 18 48 22 46 29C44 36 48 39 43 44C38 48 33 47 32 53L34 64H64Z"/></g><path d="M32 60.5C27.6 60.5 24.6 57.2 21.4 52.2C15.2 42.6 8.6 30.6 5.9 20.4C3.6 11.6 7.6 6.6 15.4 4.9C20.4 3.8 26.2 3.3 32 3.3C37.8 3.3 43.6 3.8 48.6 4.9C56.4 6.6 60.4 11.6 58.1 20.4C55.4 30.6 48.8 42.6 42.6 52.2C39.4 57.2 36.4 60.5 32 60.5Z" fill="none" stroke="#000" stroke-width="4"/></svg>MK Music</a><nav aria-label="Main"><a href="lessons/">Lessons</a><a href="jams/">Jams</a><a href="live/">Live</a></nav></header>
+<main id="main">
+<section class="hero brass">
+<div>
+<h1>From first note to first gig.</h1>
+<p class="lead">Lessons, jam nights and live music in Milton Keynes.</p>
+<div class="keys"><a class="key black" href="lessons/">Find a teacher</a><a class="key" href="jams/">Join a jam</a><a class="key" href="live/">See what’s on</a></div>
+</div>
+<div class="stage">
+<div id="city"></div>
+<div class="playbar"><button class="go" id="go" type="button"><svg viewBox="0 0 64 64" aria-hidden="true"><path class="p" d="M32 60.5C27.6 60.5 24.6 57.2 21.4 52.2C15.2 42.6 8.6 30.6 5.9 20.4C3.6 11.6 7.6 6.6 15.4 4.9C20.4 3.8 26.2 3.3 32 3.3C37.8 3.3 43.6 3.8 48.6 4.9C56.4 6.6 60.4 11.6 58.1 20.4C55.4 30.6 48.8 42.6 42.6 52.2C39.4 57.2 36.4 60.5 32 60.5Z" transform="rotate(-90 32 32)"/><path class="x" d="M23 23h18v18H23z" fill="#fff" hidden/></svg><span>Play Milton Keynes</span></button><p class="small" id="hint">Every grid square is a key. Tap to change the tune.</p><p class="more" id="more" hidden><button class="link" type="button" id="share">Share your tune</button><button class="link" type="button" id="clear">Clear</button></p></div>
+</div>
+</section>
+<section class="pick"><h2>What do you want to play?</h2></section>
+<div class="tiles"><div class="tile" data-play="guitar"><img src="assets/img/guitar-800.webp" width="800" height="800" alt="" loading="lazy" decoding="async"><a href="lessons/?i=guitar">Guitar</a><button class="hear" type="button" aria-label="Hear it on guitar"><svg viewBox="0 0 64 64" aria-hidden="true"><path class="p" d="M32 60.5C27.6 60.5 24.6 57.2 21.4 52.2C15.2 42.6 8.6 30.6 5.9 20.4C3.6 11.6 7.6 6.6 15.4 4.9C20.4 3.8 26.2 3.3 32 3.3C37.8 3.3 43.6 3.8 48.6 4.9C56.4 6.6 60.4 11.6 58.1 20.4C55.4 30.6 48.8 42.6 42.6 52.2C39.4 57.2 36.4 60.5 32 60.5Z" transform="rotate(-90 32 32)"/><path class="x" d="M23 23h18v18H23z" fill="#fff" hidden/></svg></button></div><div class="tile" data-play="piano"><img src="assets/img/piano-800.webp" width="800" height="800" alt="" loading="lazy" decoding="async"><a href="lessons/?i=piano">Piano</a><button class="hear" type="button" aria-label="Hear it on piano"><svg viewBox="0 0 64 64" aria-hidden="true"><path class="p" d="M32 60.5C27.6 60.5 24.6 57.2 21.4 52.2C15.2 42.6 8.6 30.6 5.9 20.4C3.6 11.6 7.6 6.6 15.4 4.9C20.4 3.8 26.2 3.3 32 3.3C37.8 3.3 43.6 3.8 48.6 4.9C56.4 6.6 60.4 11.6 58.1 20.4C55.4 30.6 48.8 42.6 42.6 52.2C39.4 57.2 36.4 60.5 32 60.5Z" transform="rotate(-90 32 32)"/><path class="x" d="M23 23h18v18H23z" fill="#fff" hidden/></svg></button></div><div class="tile" data-play="drums"><img src="assets/img/drums-800.webp" width="800" height="800" alt="" loading="lazy" decoding="async"><a href="lessons/?i=drums">Drums</a><button class="hear" type="button" aria-label="Hear it on drums"><svg viewBox="0 0 64 64" aria-hidden="true"><path class="p" d="M32 60.5C27.6 60.5 24.6 57.2 21.4 52.2C15.2 42.6 8.6 30.6 5.9 20.4C3.6 11.6 7.6 6.6 15.4 4.9C20.4 3.8 26.2 3.3 32 3.3C37.8 3.3 43.6 3.8 48.6 4.9C56.4 6.6 60.4 11.6 58.1 20.4C55.4 30.6 48.8 42.6 42.6 52.2C39.4 57.2 36.4 60.5 32 60.5Z" transform="rotate(-90 32 32)"/><path class="x" d="M23 23h18v18H23z" fill="#fff" hidden/></svg></button></div><div class="tile" data-play="voice"><img src="assets/img/singing-800.webp" width="800" height="800" alt="" loading="lazy" decoding="async"><a href="lessons/?i=singing">Singing</a><button class="hear" type="button" aria-label="Hear it on voice"><svg viewBox="0 0 64 64" aria-hidden="true"><path class="p" d="M32 60.5C27.6 60.5 24.6 57.2 21.4 52.2C15.2 42.6 8.6 30.6 5.9 20.4C3.6 11.6 7.6 6.6 15.4 4.9C20.4 3.8 26.2 3.3 32 3.3C37.8 3.3 43.6 3.8 48.6 4.9C56.4 6.6 60.4 11.6 58.1 20.4C55.4 30.6 48.8 42.6 42.6 52.2C39.4 57.2 36.4 60.5 32 60.5Z" transform="rotate(-90 32 32)"/><path class="x" d="M23 23h18v18H23z" fill="#fff" hidden/></svg></button></div><div class="tile" data-play="violin"><img src="assets/img/violin-800.webp" width="800" height="800" alt="" loading="lazy" decoding="async"><a href="lessons/?i=violin">Violin</a><button class="hear" type="button" aria-label="Hear it on violin"><svg viewBox="0 0 64 64" aria-hidden="true"><path class="p" d="M32 60.5C27.6 60.5 24.6 57.2 21.4 52.2C15.2 42.6 8.6 30.6 5.9 20.4C3.6 11.6 7.6 6.6 15.4 4.9C20.4 3.8 26.2 3.3 32 3.3C37.8 3.3 43.6 3.8 48.6 4.9C56.4 6.6 60.4 11.6 58.1 20.4C55.4 30.6 48.8 42.6 42.6 52.2C39.4 57.2 36.4 60.5 32 60.5Z" transform="rotate(-90 32 32)"/><path class="x" d="M23 23h18v18H23z" fill="#fff" hidden/></svg></button></div><div class="tile" data-play="ukulele"><img src="assets/img/ukulele-800.webp" width="800" height="800" alt="" loading="lazy" decoding="async"><a href="lessons/?i=ukulele">Ukulele</a><button class="hear" type="button" aria-label="Hear it on ukulele"><svg viewBox="0 0 64 64" aria-hidden="true"><path class="p" d="M32 60.5C27.6 60.5 24.6 57.2 21.4 52.2C15.2 42.6 8.6 30.6 5.9 20.4C3.6 11.6 7.6 6.6 15.4 4.9C20.4 3.8 26.2 3.3 32 3.3C37.8 3.3 43.6 3.8 48.6 4.9C56.4 6.6 60.4 11.6 58.1 20.4C55.4 30.6 48.8 42.6 42.6 52.2C39.4 57.2 36.4 60.5 32 60.5Z" transform="rotate(-90 32 32)"/><path class="x" d="M23 23h18v18H23z" fill="#fff" hidden/></svg></button></div><div class="tile" data-play="bass"><img src="assets/img/bass-800.webp" width="800" height="800" alt="" loading="lazy" decoding="async"><a href="lessons/?i=bass">Bass</a><button class="hear" type="button" aria-label="Hear it on bass"><svg viewBox="0 0 64 64" aria-hidden="true"><path class="p" d="M32 60.5C27.6 60.5 24.6 57.2 21.4 52.2C15.2 42.6 8.6 30.6 5.9 20.4C3.6 11.6 7.6 6.6 15.4 4.9C20.4 3.8 26.2 3.3 32 3.3C37.8 3.3 43.6 3.8 48.6 4.9C56.4 6.6 60.4 11.6 58.1 20.4C55.4 30.6 48.8 42.6 42.6 52.2C39.4 57.2 36.4 60.5 32 60.5Z" transform="rotate(-90 32 32)"/><path class="x" d="M23 23h18v18H23z" fill="#fff" hidden/></svg></button></div><div class="tile" data-play="sax"><img src="assets/img/saxophone-800.webp" width="800" height="800" alt="" loading="lazy" decoding="async"><a href="lessons/?i=saxophone">Saxophone</a><button class="hear" type="button" aria-label="Hear it on saxophone"><svg viewBox="0 0 64 64" aria-hidden="true"><path class="p" d="M32 60.5C27.6 60.5 24.6 57.2 21.4 52.2C15.2 42.6 8.6 30.6 5.9 20.4C3.6 11.6 7.6 6.6 15.4 4.9C20.4 3.8 26.2 3.3 32 3.3C37.8 3.3 43.6 3.8 48.6 4.9C56.4 6.6 60.4 11.6 58.1 20.4C55.4 30.6 48.8 42.6 42.6 52.2C39.4 57.2 36.4 60.5 32 60.5Z" transform="rotate(-90 32 32)"/><path class="x" d="M23 23h18v18H23z" fill="#fff" hidden/></svg></button></div></div>
+<section class="white else"><a class="key" href="lessons/?i=other">Something else</a></section>
+<section class="white"><h2>On soon</h2><ul class="on" id="soon" style="margin-top:clamp(24px,3vw,40px)"></ul><p style="margin-top:28px"><a class="key" href="live/">See everything</a></p></section>
+<section class="jam brass"><h2>Play with other people.</h2><p class="lead">Jam nights and groups for any level, even if you’ve just started.</p><div class="keys"><a class="key black" href="jams/">Join the first jam</a></div>
+<picture><source media="(max-width:700px)" srcset="assets/img/jam-900.webp"><img src="assets/img/jam-2200.webp" width="2200" height="1375" alt="A circle of instruments and empty stools around a cowhide rug" loading="lazy" decoding="async"></picture></section>
+<section class="teachme brass"><div class="say"><h2>Teach music?</h2><p class="lead">Tell us what you teach and where, and we’ll match you with people nearby.</p><div class="keys"><a class="key black" href="teach/">Teach with MK Music</a></div></div>
+<picture><source media="(max-width:700px)" srcset="assets/img/teach-900.webp"><img src="assets/img/teach-2200.webp" width="2200" height="1375" alt="An upright piano with two stools, one for the teacher and one for you" loading="lazy" decoding="async"></picture></section>
+</main>
+<footer class="white">
+<nav aria-label="More"><a href="lessons/">Lessons</a><a href="jams/">Jams</a><a href="live/">Live</a><a href="teach/">Teach</a><a data-contact href="jams/">Contact</a></nav>
+<p class="small">MK Music, Milton Keynes. Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a>. <a href="assets/audio/CREDITS.txt">Sound credits</a>.</p>
+</footer>
+<script type="module" src="assets/js/home.js"></script>
+</body>
+</html>

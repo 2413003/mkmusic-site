@@ -1,0 +1,16 @@
+Where the sounds come from
+
+Piano, violin, cowbell
+  VSCO 2: Community Edition, recorded by Sam Gossner and Simon Dalzell. CC0 (public domain).
+  https://github.com/sgossner/VSCO-2-CE
+
+Drums
+  Virtuosity Drums, played by Austin McMahon. CC0 (public domain).
+  https://github.com/sfzinstruments/virtuosity_drums
+
+Guitar, ukulele, bass, saxophone, voice
+  FluidR3 GM soundfont, pre-rendered by the MIDI.js Soundfonts project. Creative Commons Attribution 3.0.
+  https://github.com/gleitz/midi-js-soundfonts
+  https://creativecommons.org/licenses/by/3.0/us/
+
+Changed for this site: single notes were trimmed, set to the same level and joined into one file per instrument.
