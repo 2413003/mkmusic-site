@@ -14,7 +14,7 @@ export function city(el,{on=[],single=false,label='The grid squares of Milton Ke
   el.innerHTML=`<svg viewBox="-4 -14 1008 ${H+30}" role="group" aria-label="${label}"><path class="sh" d="${D.join('')}"/>${PADS.map((p,i)=>`<g class="pad" data-i="${i}" role="button" tabindex="${i===first?0:-1}" aria-label="${name(i)}" aria-pressed="false"><path class="s" d="${D[i]}"/><path class="t" d="${D[i]}"/></g>`).join('')}</svg><b class="tag" hidden></b>`;
   const svg=el.firstElementChild,G=[...svg.querySelectorAll('.pad')],tag=el.lastElementChild;let hide,last=[];
   const paint=i=>{const o=sel.has(i);G[i].classList.toggle('on',o);G[i].setAttribute('aria-pressed',o)};sel.forEach(paint);
-  const say=i=>{const p=PADS[i];tag.textContent=name(i);tag.hidden=false;tag.style.left=Math.min(88,Math.max(12,(p[1]+4)/10.08))+'%';tag.style.top=(p[2]-4)/(H+30)*100+'%';clearTimeout(hide);hide=setTimeout(()=>tag.hidden=true,1700)};
+  const say=i=>{const p=PADS[i];tag.textContent=name(i);tag.hidden=false;const W=el.clientWidth,w=tag.offsetWidth/2;tag.style.left=Math.min(W-w,Math.max(w,(p[1]+4)/1008*W))+'px';tag.style.top=(p[2]-4)/(H+30)*100+'%';clearTimeout(hide);hide=setTimeout(()=>tag.hidden=true,1700)};
   const api={sel,G,
     set(i,o){if(single)[...sel].forEach(k=>{sel.delete(k);paint(k)});o?sel.add(i):sel.delete(i);paint(i)},
     all(names){[...sel].forEach(k=>{sel.delete(k);paint(k)});names.forEach(n=>{const i=typeof n==='number'?n:index(n);if(i>=0){sel.add(i);paint(i)}})},

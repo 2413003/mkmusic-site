@@ -25,8 +25,9 @@ export function ask(form,{subject,open,skip=[]}){
   const wrong=(q,t)=>{const e=$('.err',q);if(e){e.textContent=t||'';e.hidden=!t}};
   form.addEventListener('input',e=>{const q=e.target.closest('[data-k]');if(q)wrong(q);if(e.target.name==='what')$$('[data-k]',form).slice(0,2).forEach(x=>wrong(x))});
   form.addEventListener('submit',e=>{e.preventDefault();let first;
-    Q().forEach(q=>{const need=q.dataset.need;if(!need)return;let ok=answer(q).length;if(q.dataset.k==='Instrument')ok=get('what').length&&(!odd.checked||get('other').length);else if(odd&&q.contains(odd)&&odd.checked)ok=get('other').length;wrong(q,ok?'':odd?.checked&&!get('other').length&&(q.contains(odd)||q.dataset.k==='Instrument')?'Tell us which instrument.':need);if(!ok&&!first)first=q});
-    if(first){const t=$('input:not([hidden]),select',first);first.scrollIntoView({block:'start',behavior:'smooth'});t?.focus({preventScroll:true});return}
+    Q().forEach(q=>{const need=q.dataset.need;if(!need)return;const mine=odd&&(q.contains(odd)||q.dataset.k==='Instrument'),blank=mine&&odd.checked&&!get('other').length,ok=!blank&&(mine&&odd.checked||(q.dataset.k==='Instrument'?get('what'):answer(q)).length);
+      const at=blank?odd.closest('[data-k]'):q;wrong(q);wrong(at,ok?'':blank?'Tell us which instrument.':need);if(!ok&&!first)first=at});
+    if(first){const t=$('input.text:not([hidden])',first)||$('input:not([hidden]),select',first);first.scrollIntoView({block:'start',behavior:'smooth'});t?.focus({preventScroll:true});return}
     const lines=Q().filter(q=>!skip.includes(q.dataset.k)).map(q=>[q.dataset.k,answer(q)]).filter(([,a])=>a.length).map(([k,a])=>k+': '+a.join(', '));
     const body=['Hello MK Music,','',open(get),'',...lines].join('\n');fallback($('#after',form),body);location.href=mailto(subject(get),body)});
   return get}
