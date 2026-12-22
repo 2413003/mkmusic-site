@@ -16,7 +16,7 @@ Past dates hide themselves. Update `CHECKED` at the top whenever you check the l
 
 ## How the forms work
 
-They open the visitor's own email app with their answers filled in. Nothing is stored on the site.
+Each one sends itself from the page to the MK contact address through FormSubmit (formsubmit.co), which emails it on. The first one makes FormSubmit send an "Activate Form" link, and it holds messages until that is clicked. If a form can't be sent, the page says so and offers the message to copy. Nothing is stored on the site.
 
 ## What the site promises
 
